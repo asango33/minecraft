@@ -1,0 +1,64 @@
+/* General page styles */          
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aquamarine;
+    color: palevioletred ;
+    margin: 0;
+    padding: 0;
+} 
+
+/* Header styles */  
+header{
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1{
+    margin: 0;
+    color:plum ;
+    text-shadow: 2px 2xp black ;
+}
+
+/* Navigation  styles */  
+nav a{
+    color:black;
+    text-decoration:none ;
+    margin: 0 10xp ;
+}
+
+nav a:hover{
+color:aqua  ; 
+}
+
+/* Section styles */  
+section{
+    padding: 20px;
+}
+
+section h2{
+color: fuchsia;
+border-bottom: 2px solid snow;
+}
+
+/* Section styles */  
+img{
+    display: block;
+    margin: 10px;
+    border: 3px solid rgb(96, 96, 180) ;
+    width: 150px;
+    height: 150px;
+    transition: transform 0.5s ease-in-out;
+}
+
+img:hover{
+    transform: scale(3.2) rotate(360deg);
+}
+
+   /* Footer styles */  
+   footer{
+background-color: aqua;
+text-align: center ;
+padding: 10px;
+color: black;
+   }
